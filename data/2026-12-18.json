@@ -4,19 +4,19 @@
   "weather": [
     {
       "city": "세종",
-      "high": null,
-      "low": null,
-      "sky": null,
+      "high": 5,
+      "low": 2,
+      "sky": "구름많음",
       "rain": null,
-      "note": null
+      "note": "밤부터 흐려져요. 따뜻하게 입으세요"
     },
     {
       "city": "인천",
-      "high": null,
-      "low": null,
-      "sky": null,
+      "high": 2,
+      "low": -1,
+      "sky": "구름많음",
       "rain": null,
-      "note": null
+      "note": "찬 바람이 불어요. 목도리 챙기세요"
     }
   ],
   "top": [
